@@ -1,0 +1,14 @@
+{
+  "name": "llm-eval-harness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline LLM evaluation harness with golden tests and regression detection",
+  "type": "module",
+  "scripts": {
+    "demo": "node src/cli.ts",
+    "test": "node --test \"test/*.test.ts\""
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
